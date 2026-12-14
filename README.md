@@ -4,6 +4,18 @@
 
 Aventura de acción y plataformas 2D creada en GameMaker. Xkán busca las páginas de un códice con la ayuda de Ixtli. Cada una de las cuatro rutas termina en un duelo contra una leyenda.
 
+## Equipo de desarrollo
+
+Mexiverso es un proyecto en equipo. Cada integrante aportó una parte de la experiencia de juego.
+
+| Integrante | Área | Aportación |
+|---|---|---|
+| Alexander Gamaliel Velenzuela | Arte 2D | Creó los sprites del juego. |
+| Hanniel Alberto Mercado | Audio | Buscó y seleccionó los recursos sonoros del juego. |
+| Jesús Humberto Robles Loredo | Programación y pruebas | Programó los scripts en GML, coordinó el desarrollo general y realizó pruebas de jugabilidad. |
+
+[Ver los créditos, los recursos de cada área y la guía de pruebas](CREDITOS.md)
+
 ## Jugar
 
 En **Releases** elige el archivo de tu plataforma. Para comprobar la integridad compara su huella SHA-256 con la de SHA256SUMS.txt.
@@ -47,3 +59,4 @@ python tools/validar_mapas.py
 Versión de prueba con compensación de pasos de movimiento y botones táctiles redistribuidos. Windows compiló, pero el ejecutor local presentó un error de DLL. La firma Android se verificó. Queda pendiente la prueba en un teléfono físico.
 
 Mantén el repositorio privado hasta revisar los derechos de distribución de música, voces e ilustraciones. Los recursos de terceros conservan sus licencias originales.
+
