@@ -1,0 +1,16 @@
+SAN LUCERO — NUEVA REFERENCIA, TEXTURAS Y RELIEVE 2.5D
+Abre mexiverso.yyp. Inicia una partida nueva para ver la distribución actual.
+
+Superficie: plaza, mercado, bosque y ruinas.
+Subsuelo: cuevas, río y templo. Tres escaleras largas conectan ambas alturas.
+Dimensiones: 6144 x 1536. Construcción: 1.235 bloques sólidos y 23 escaleras independientes.
+Nuevas texturas inspiradas en la paleta inferior de la referencia: piedra biselada, madera, grecas, tierra/césped, roca de cueva y piedra dorada. Largueros y peldaños texturizados, sombras, bordes iluminados y luces cálidas subterráneas.
+Es un acabado visual 2.5D: conserva el movimiento lateral y la colisión de plataformas.
+
+Archivos: sprites/spr_lucero_relieve; scripts/scr_lucero_grid; objects/obj_solid, obj_ladder_lucero, obj_world, obj_player; rooms/Room1; scripts/scr_session; mexiverso.yyp.
+Arte y geometría: arte_fuente/Atlas_relieve_25D.png, Referencia_San_Lucero_vertical.png y San_Lucero_vertical_geometria.json. Atlas generado con ImageGen a partir de la referencia del usuario. Originales anteriores conservados.
+
+A/D mueve; Espacio salta; W/S sube y baja; J/X golpea; Q piñata; F mariachi; E interactúa; M muestra mapa; F11 pantalla completa.
+Arena existente de La Llorona al final del templo tras vencer a nueve guardianes.
+
+Validación: compilación correcta; prueba visual de arranque; verificación de ausencia de bloques solapados, apoyos de las 23 escaleras, enemigos, guardado y puerta del jefe. Recorrido completo pendiente. Esta nota sustituye las cifras y distribución de versiones anteriores.

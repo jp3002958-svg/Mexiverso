@@ -1,0 +1,21 @@
+MEXIVERSO - PODERES Y LEYENDAS
+
+Abre mexiverso.yyp. Se conservan la historia ilustrada, menu y NPC originales.
+
+Q: lanzar una pinata de siete picos. Explota en confeti y causa 3 de dano en un radio de 110 pixeles. Recarga: 1,7 segundos.
+Recoge el guitarron cerca del inicio de cada zona para desbloquear F.
+F: invocar mariachi aliado durante 5 segundos. Sus notas danan a enemigos cercanos. Recarga: 10 segundos.
+
+Tres niveles de 5400 pixeles cada uno (antes 2960), con rutas altas, monedas, plataformas y un segundo brasero de control cerca de x=3990.
+Cada nivel contiene 9 guardianes y un jefe. Vencelos y pulsa E junto al arco del extremo este.
+La Llorona: lanza lamentos que puedes saltar.
+El Charro Negro: embiste a caballo tras avisar.
+El Nahual: realiza saltos de ataque.
+Los jefes tienen representaciones geometricas originales sencillas y patrones propios.
+
+A/D: mover; Espacio: saltar; J/X: golpe; E: hablar/arco; M: mapa; R: reiniciar; Esc: menu.
+La nueva version usa un guardado separado para conservar intactas las partidas antiguas; inicia una aventura nueva.
+
+Nuevo recurso: obj_poder (pinata, confeti, mariachi, guitarron y lamentos).
+Modificados: obj_player, obj_enemy, obj_world, scr_session, Room1, rm_barranca, rm_templo y mexiverso.yyp.
+Verificacion: compilacion correcta; 36 comprobaciones ejecutadas para recoger/invocar mariachi, lanzar pinata, dano, recargas, guardado y tres niveles largos. El equilibrio de dificultad requiere una partida completa.

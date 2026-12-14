@@ -1,0 +1,1 @@
+is_boss=true;art_kind=2;hp=24;max_hp=hp;

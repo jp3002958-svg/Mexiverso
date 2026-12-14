@@ -1,0 +1,2 @@
+Todos los tipos de bloques del editor usan ahora la misma piedra del bloque de piedra del nivel 1, tanto en el editor como en el juego. Se conservan los nombres de objetos, posiciones, tamaños, escalas y distribución de tu ZIP.
+Desde la altura del suelo de la plaza (Y=512), el fondo es una pared opaca de roca que cubre por completo el paisaje superior. La pared se oscurece con la profundidad para distinguir los bloques jugables. Se conservan el agua decorativa, las luces y las escaleras.

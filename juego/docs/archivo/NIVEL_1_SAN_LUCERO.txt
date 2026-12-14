@@ -1,0 +1,14 @@
+NIVEL 1 - PUEBLO DE SAN LUCERO
+Abre mexiverso.yyp en GameMaker. Inicia una partida nueva para recorrer el nivel actualizado.
+Mapa de 6144 x 1890: plaza, mercado, bosque, río, cuevas, ruinas y templo.
+A/D o flechas: caminar. Espacio: saltar. W/S o arriba/abajo: escaleras.
+J/X: ataque. Q: piñata. F: mariachi después de recoger el guitarrón.
+M: mapa con posición. E: interacción / puerta del templo tras derrotar nueve guardianes.
+Cinco braseros guardan el avance. El templo conecta con la arena existente de La Llorona.
+F11: pantalla completa. Esc: menú.
+Arte original recibido conservado en arte_fuente/Nivel_1_San_Lucero.png.
+Fondo limpio derivado con ImageGen en arte_fuente/Nivel_1_San_Lucero_limpio.png.
+Fondo sin filtrado, ampliación entera de 3x. La lámina original se conserva en el mapa de consulta.
+Validación: compilación correcta; comprobación de posición de nueve enemigos y cinco puntos de guardado. No se ha completado una partida íntegra del nivel.
+
+Actualización 26 septiembre: 68 tramos de colisión trazados sobre el fondo y 13 escaleras de la ilustración. Se eliminó el dibujo artificial de plataformas/escaleras. W/S sube/baja; Espacio permite salir saltando de la escalera. Texturas de San Lucero sin reducción automática, suavizado desactivado y cámara alineada a píxeles. Compilación correcta y posiciones de enemigos/guardado verificadas; recorrido completo pendiente de prueba.

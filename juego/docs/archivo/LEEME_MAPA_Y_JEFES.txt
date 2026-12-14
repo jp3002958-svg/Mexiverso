@@ -1,0 +1,25 @@
+MAPA ILUSTRADO Y CUATRO LEYENDAS
+
+M abre/cierra el mapa; B alterna mapa y galeria de jefes mientras el mapa esta abierto.
+El mapa usa la ilustracion proporcionada. Los marcadores indican actual, completado y pendiente.
+Pueblo y canales se recorren en la primera zona. Mexico Antiguo y Dia de Muertos aparecen como NO DISPONIBLE; no se han creado esos niveles.
+
+Ruta jugable (cuatro zonas de 5400 pixeles):
+1. Pueblo/canales: La Llorona y sus lamentos.
+2. Camino rural: Charro Negro y su embestida.
+3. Bosque: Nahual y sus saltos.
+4. Reino de Alebrijes: Alebrije Ancestral con saltos y rafagas multicolor.
+Derrota a nueve guardianes y al jefe; pulsa E junto al arco del este.
+Los jefes tienen sprites detallados basados en la referencia y barra de vida. Las imagenes del catalogo representan ataques de referencia; la jugabilidad implementada es la descrita arriba.
+
+Se conservan historia, menu, pinata Q, mariachi F y NPC originales.
+Los guardados v3 siguen funcionando. La ultima zona de esa version ahora conduce al Alebrije.
+
+Nuevos recursos: spr_mapa_leyendas, spr_jefes_atlas, sh_chroma, rm_alebrijes.
+Modificados: mexiverso.yyp, obj_world, obj_enemy, obj_player, obj_poder y scr_session.
+Arte original adjunto conservado en arte_fuente/Mapa_y_jefes_referencia.png.
+Atlas integrado: arte_fuente/Jefes_atlas_original.png.
+
+Herramienta de arte: image_gen integrada. Prompt inicial: un atlas pixel art 1536x1024 de cuatro jefes en cuadricula 2x2, Llorona arriba izquierda, Charro Negro arriba derecha, Nahual abajo izquierda y Alebrije abajo derecha, mirando a la derecha, sin letras ni escenario, basado en la referencia del usuario. Prompt final: conservar personajes y sustituir fondo por verde uniforme RGB 0,255,0. El shader elimina el verde durante el dibujo. No se retocaron los pixeles con herramientas alternativas.
+
+Validacion final: 65 comprobaciones aprobadas en ejecucion: cuatro jefes, derrotas persistentes, portales, victoria final, poderes y guardado. Revision visual del mapa y del dibujo del jefe con fondo eliminado. No equivale a una partida completa de balance.

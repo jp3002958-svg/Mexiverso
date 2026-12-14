@@ -1,0 +1,22 @@
+MEXIVERSO JUEGO - AVENTURA DE LAS TRES LUCES
+
+Abre mexiverso.yyp en GameMaker y pulsa Ejecutar. La primera pantalla es el menu.
+
+Tres niveles originales conectados por arcos:
+1. San Lucero: Centinela de Barro, embestida avisada.
+2. Barranca del Viento: Ala de Obsidiana, salto de ataque.
+3. Templo de la Brasa: Corazon de Brasa, onda de suelo que debes saltar.
+
+Cada zona contiene cinco guardianes y un jefe. Vence a todos y pulsa E en el arco del extremo derecho. El ultimo arco completa la aventura.
+M abre/cierra el mapa de ruta y pausa al jugador y enemigos.
+A/D o flechas: mover. Espacio: saltar. J/X: atacar. E: hablar/entrar al arco.
+R reinicia el nivel actual. Esc guarda y regresa al menu. F11 cambia pantalla completa.
+El brasero cura y fija el punto de reaparicion. Los jefes avisan durante 45 fotogramas antes de atacar y aceleran cuando su vida baja a la mitad.
+Continuar restaura la zona, el jugador, las monedas, enemigos y estado del jefe.
+El guardado de esta aventura es independiente del prototipo de un nivel.
+
+Recursos nuevos: rooms/rm_barranca y rooms/rm_templo.
+Modificados: mexiverso.yyp; obj_world (creacion, paso y dibujos); obj_player (paso); obj_enemy (creacion, paso y dibujo); obj_npc (paso); obj_menu (creacion); scr_session.
+Arte reutilizado del proyecto; jefes con escala, nombres, vida y patrones propios. No se incluyen mapas ni personajes de Guacamelee.
+
+Verificacion: compilacion correcta y 40 comprobaciones en el motor sobre las tres regiones, jefes, fases de ataque, derrota, menu y guardado/restauracion. No sustituye una partida completa de balance de dificultad.

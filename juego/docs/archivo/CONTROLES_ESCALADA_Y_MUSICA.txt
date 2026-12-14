@@ -1,0 +1,2 @@
+W/S o flechas arriba/abajo: subir y bajar escaleras. Espacio: saltar desde la escalera. V: silenciar o activar la musica del nivel.
+Musica instrumental original sintetizada. La narracion conserva su audio independiente.

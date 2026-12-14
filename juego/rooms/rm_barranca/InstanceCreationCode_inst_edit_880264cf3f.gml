@@ -1,0 +1,1 @@
+words="Sigue el camino de piedra hasta el arco. Las escaleras llevan a rutas altas con monedas. M muestra tu posicion y los guardianes.";

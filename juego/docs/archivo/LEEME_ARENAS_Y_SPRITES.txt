@@ -1,0 +1,40 @@
+MEXIVERSO - SPRITES ANIMADOS Y ARENAS DE JEFES
+
+Esta es la version mas reciente. Abre mexiverso.yyp en GameMaker.
+
+FLUJO
+Recorre cada nivel largo y derrota a sus 9 guardianes. Pulsa E en el arco del extremo derecho para entrar a una room separada de batalla.
+Cada arena tiene paredes, plataformas para esquivar y una presentacion del jefe. La salida se activa al derrotarlo. Pulsa E en el arco para ir al siguiente nivel.
+Tras el Alebrije Ancestral se completa la aventura. R reinicia la batalla actual. Esc guarda y vuelve al menu; Continuar recupera tambien las arenas.
+
+SPRITES
+Mariachi: cuatro poses de guitarra, con notas musicales.
+Pinata: burro de colores con poses de movimiento, salto y explosion.
+Llorona, Charro Negro y Nahual: poses segun reposo, movimiento, salto y ataque.
+Alebrije: conserva su arte detallado anterior.
+La nueva lamina se adapta a un atlas original; no contiene todas las animaciones dibujadas en la referencia.
+
+ATAQUES
+La Llorona alterna olas horizontales y lluvia espectral. Las columnas azules avisan donde caera la lluvia.
+El Charro Negro alterna embestida y lazos rojos.
+El Nahual alterna salto de ataque y ondas de rugido que se pueden saltar.
+El Alebrije alterna salto con disparos y rafagas de colores.
+Todos avisan antes de atacar y acortan su descanso cuando pierden la mitad de su vida.
+
+CONTROLES
+A/D o flechas: mover. Espacio: saltar. J/X: golpe.
+Q: lanzar pinata. F: mariachi aliado tras recoger guitarron.
+E: hablar/entrar/salir. M: mapa. B dentro del mapa: jefes. R: reiniciar. Esc: guardar/menu.
+
+NUEVOS RECURSOS
+spr_combate_animado.
+rm_arena_llorona, rm_arena_charro, rm_arena_nahual, rm_arena_alebrije.
+Modificados: obj_world, obj_player, obj_enemy, obj_poder, scr_session y mexiverso.yyp.
+
+ARTE
+Herramienta: image_gen integrada. Atlas final: arte_fuente/Sprites_combate_animados.png.
+Referencia original: arte_fuente/Referencia_sprites_combate.png.
+Prompt: atlas pixel art de 1536x1024, 4 columnas y 5 filas sobre verde uniforme RGB 0,255,0. Filas: mariachi tocando guitarra, burro pinata, Llorona, Charro Negro a caballo y Nahual. Cuatro poses por personaje: reposo, movimiento, salto y ataque; mariachi con cuatro poses de guitarra, pinata con explosion final. Personajes mirando a la derecha, basados en la referencia proporcionada, sin texto ni escenario. Fondo eliminado por shader dentro del juego.
+
+VALIDACION
+Compilacion satisfactoria. 71 comprobaciones en el motor: cuatro niveles con 9 enemigos sin jefe, cuatro arenas separadas, poderes conservados, guardado/Continuar, ataques alternos, saltos, proyectiles, derrota persistente, portales y victoria final. Revision visual del combate. No sustituye una partida completa para ajustar dificultad.

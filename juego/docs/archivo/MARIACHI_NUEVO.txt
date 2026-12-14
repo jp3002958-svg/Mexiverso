@@ -1,0 +1,4 @@
+Reemplazo del mariachi con capa roja, traje negro y bordado dorado basado en la referencia mas reciente. Atlas 6x4: reposo, carrera, guitarrazо y salto. Golpe cada 40 pasos, impacto en paso 14 (tercer cuadro), dano frontal y onda de notas sincronizados. Invocacion F tras recoger guitarron.
+Arte preparado con image_gen integrada. Prompt: preserve supplied mariachi red cape, sombrero, guitar, black gold charro suit; 6x4 animation grid with distinct guitar windup/strike/followthrough/recovery, idle/run/jump; solid green chroma key background. Second edit: replace brown gradient background only with pure RGB(0,255,0), preserve all sprites and layout. PNG conservado sin recompresion adicional.
+
+Version final: PNG RGBA con transparencia real; se conserva alfa y se dibuja sin chroma key. Tercera edicion image_gen: remove background only, preserve all characters, return genuine transparent PNG.

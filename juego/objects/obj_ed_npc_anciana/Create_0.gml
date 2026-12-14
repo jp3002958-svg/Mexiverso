@@ -1,0 +1,1 @@
+event_inherited();art=spr_anciana;who="Anciana";words="Salta entre las orillas. Los braseros guardan tu camino.";depth=-30;

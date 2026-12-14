@@ -1,0 +1,1 @@
+ladder_height=sprite_height;

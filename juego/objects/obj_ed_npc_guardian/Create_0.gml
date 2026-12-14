@@ -1,0 +1,1 @@
+event_inherited();art=spr_campesino;who="Guardian del templo";words="Vence a los guardianes y pulsa E en la puerta del templo.";depth=-30;

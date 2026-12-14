@@ -1,0 +1,3 @@
+Escaleras: Espacio permite saltar hacia una plataforma, incluso manteniendo W. Se evita volver a agarrar inmediatamente y se permite cruzar el borde al subir. W/S sube/baja.
+Mapa: nueva versión de arte más definida generada con ImageGen a partir del fondo anterior. Resolución real 2048x768, sin filtrado y sin reducción automática; el original se conserva en arte_fuente.
+Validación: compilación GameMaker correcta. No se ha completado una prueba manual de todas las escaleras.

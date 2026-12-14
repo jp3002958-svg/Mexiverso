@@ -1,0 +1,187 @@
+Crea la introducción cinematográfica de un videojuego 2D de aventura y plataformas llamado:
+
+“MEXIVERSO 1: RAÍCES DE UNA LEYENDA”
+
+ESTILO:
+Pixel art detallado y colorido, inspirado en videojuegos de aventura y plataformas. La ambientación debe representar diferentes regiones, épocas, tradiciones y leyendas de México. Debe sentirse misteriosa, épica y divertida, sin ser demasiado oscura.
+
+HISTORIA:
+
+Hace mucho tiempo, las historias, leyendas y recuerdos de México estaban protegidos por un objeto ancestral llamado “El Códice del Mexiverso”.
+
+Dentro del códice convivían historias de héroes, pueblos antiguos, criaturas fantásticas, música, tradiciones y leyendas transmitidas durante generaciones.
+
+Una noche, durante una extraña alineación de la Luna, el códice se rompe misteriosamente y sus páginas mágicas se dispersan por todo México.
+
+Al desaparecer las páginas, las fronteras entre las leyendas y el mundo real comienzan a romperse.
+
+La Llorona aparece cerca de antiguos canales.
+Los alebrijes cobran vida.
+El Charro Negro cabalga nuevamente por caminos abandonados.
+Los nahuales aparecen entre los bosques.
+Criaturas y guardianes ancestrales despiertan en ruinas y pirámides.
+
+Pero las páginas también han atrapado recuerdos de personajes conocidos de la cultura mexicana.
+
+El protagonista deberá recorrer el Mexiverso y encontrarse con NPC inspirados en figuras mexicanas conocidas del deporte, música, entretenimiento, arte, ciencia e historia. Estos personajes podrán ofrecer diálogos, misiones secundarias, objetos especiales o pequeños minijuegos.
+
+IMPORTANTE:
+Los personajes públicos contemporáneos deben aparecer únicamente dentro de una historia ficticia y fantástica. No atribuirles opiniones políticas, declaraciones reales, delitos, poderes reales ni hechos que no estén documentados.
+
+PERSONAJE PRINCIPAL:
+
+El jugador controla a XKÁN, un joven aventurero que encuentra una de las páginas del códice.
+
+Cuando la toca, aparece IXTLI, una guardiana espiritual que le explica:
+
+“Las historias de México están desapareciendo. Si las páginas no regresan al códice, llegará un momento en que nadie recordará cuáles fueron verdad, cuáles fueron leyenda y cuáles apenas estaban comenzando.”
+
+XKÁN acepta recuperar las páginas.
+
+ESTRUCTURA DEL JUEGO:
+
+MUNDO 1 – EL PUEBLO
+Un pueblo mexicano lleno de casas, mercados, iglesia, plaza y NPC.
+Sirve como tutorial.
+
+MUNDO 2 – LA LLORONA
+Escenario nocturno con canales, neblina, puentes y una misión relacionada con la famosa leyenda.
+
+MUNDO 3 – EL CHARRO NEGRO
+Caminos rurales, haciendas abandonadas y persecuciones a caballo.
+
+MUNDO 4 – TIERRA DE NAHUALES
+Bosques mexicanos donde algunas criaturas cambian de forma.
+
+MUNDO 5 – EL REINO DE LOS ALEBRIJES
+Un escenario extremadamente colorido lleno de criaturas fantásticas.
+
+MUNDO 6 – MÉXICO ANTIGUO
+Pirámides, templos, acertijos y ruinas inspiradas en culturas mesoamericanas, tratadas con respeto histórico y diferenciando claramente historia de fantasía.
+
+MUNDO 7 – DÍA DE MUERTOS
+Cempasúchil, velas, altares y un mundo espiritual inspirado respetuosamente en la tradición.
+
+NPC ESPECIALES:
+
+Durante la aventura pueden aparecer versiones pixel-art ficticias de mexicanos famosos como deportistas, músicos, artistas, comediantes y figuras históricas.
+
+Cada uno debe tener:
+- animación Idle
+- caminar
+- hablar
+- saludar
+- una animación característica
+- cuadro de diálogo
+- pequeña misión o interacción
+- recompensa opcional
+
+No convertirlos en enemigos.
+
+CINEMÁTICA INICIAL:
+
+1. Pantalla completamente negra.
+
+Se escucha viento.
+
+Aparece lentamente el texto:
+
+“México…”
+
+2. Mostrar una pirámide bajo las estrellas.
+
+Texto:
+
+“Una tierra donde cada pueblo guarda una historia…”
+
+3. Mostrar rápidamente diferentes escenarios:
+pirámides,
+pueblos,
+desierto,
+selva,
+Día de Muertos,
+volcanes,
+calles antiguas.
+
+Texto:
+
+“Historias de héroes.”
+“Historias de criaturas.”
+“Historias que algunos llaman leyendas…”
+
+4. Mostrar el antiguo Códice del Mexiverso flotando.
+
+El códice comienza a brillar.
+
+De repente se rompe y decenas de páginas salen volando por el cielo.
+
+5. Mostrar brevemente siluetas de La Llorona, el Charro Negro, un nahual y varios alebrijes.
+
+Texto:
+
+“Pero esta noche… las historias han despertado.”
+
+6. Una página cae frente al protagonista XKÁN.
+
+XKÁN:
+“¿Qué es esto?”
+
+La página comienza a brillar y aparece IXTLI.
+
+IXTLI:
+“Una parte de nuestra historia.”
+
+XKÁN:
+“¿Nuestra historia?”
+
+IXTLI:
+“Sí. Y si queremos conservarla… tendremos que recuperarla.”
+
+7. Mostrar un montaje rápido del juego:
+XKÁN corriendo,
+saltando entre plataformas,
+peleando contra criaturas fantásticas,
+explorando una pirámide,
+hablando con NPC,
+escapando de peligros,
+recogiendo páginas del códice.
+
+8. Pantalla negra.
+
+Aparece lentamente el logo:
+
+MEXIVERSO 1
+RAÍCES DE UNA LEYENDA
+
+Debajo:
+
+“Cada leyenda esconde una historia.”
+
+Después aparece:
+
+PRESIONA ENTER PARA CONTINUAR
+
+Al presionar ENTER debe aparecer la pantalla principal:
+
+COMENZAR JUEGO
+CONTINUAR
+CONFIGURACIÓN
+CRÉDITOS
+SALIR
+
+ANIMACIÓN DEL MENÚ:
+
+El fondo del menú no debe ser una imagen completamente estática.
+
+Agregar:
+- nubes moviéndose lentamente
+- hojas de cempasúchil flotando
+- antorchas animadas
+- agua de una cascada en movimiento
+- luces del pueblo parpadeando suavemente
+- papel picado moviéndose con el viento
+- aves pasando ocasionalmente
+- el protagonista respirando y moviendo ligeramente su capa
+- música instrumental mexicana de aventura original, sin copiar canciones existentes
+
+El resultado debe sentirse como el comienzo de una aventura mexicana grande, divertida y misteriosa.

@@ -1,0 +1,14 @@
+SAN LUCERO — NIVEL CONSTRUIDO BLOQUE A BLOQUE
+Abre mexiverso.yyp en GameMaker. Inicia una partida nueva para recorrer el diseño actualizado.
+
+Referencia: arte_fuente/Referencia_San_Lucero_bloques.png.
+Siete zonas conectadas: plaza, mercado, bosque, ruinas, cuevas, río y templo. La salida del templo conduce a la arena existente de La Llorona tras vencer a nueve guardianes.
+1.223 bloques sólidos de 32x32; 20 escaleras independientes; siete puntos de guardado.
+Texturas distintas para piedra, madera, ruinas, tierra y cuevas. Casas, puestos, árboles y columnas separados. El paisaje lejano es decorativo; la imagen de referencia no se dibuja como suelo.
+M muestra el mapa de las plataformas reales. W/S sube/baja; Espacio + dirección permite saltar desde una escalera. A/D mueve; J/X golpea; Q piñata; F mariachi tras obtener guitarrón; E interactúa; F11 pantalla completa.
+
+Archivos principales: scripts/scr_lucero_grid, objects/obj_ladder_lucero, objects/obj_solid, objects/obj_world, objects/obj_player, rooms/Room1, scripts/scr_session y mexiverso.yyp.
+Datos de la cuadrícula: arte_fuente/San_Lucero_cuadricula.json.
+Las partidas del diseño anterior se reubican al comienzo de este nivel conservando monedas y desbloqueo del mariachi.
+
+Validación: compilación correcta; comprobación de 1.223 celdas sin solapamientos, conexiones entre zonas, extremos de escaleras y posiciones iniciales. Prueba instrumentada en el motor: 40/40 comprobaciones de salto y bloqueo de reenganche en las 20 escaleras. Revisión visual de plaza y cuevas. No se ha completado una partida de principio a fin; no se garantiza ausencia absoluta de errores.

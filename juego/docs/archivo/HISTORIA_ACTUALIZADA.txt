@@ -1,0 +1,3 @@
+Historia reemplazada con la imagen proporcionada por el usuario el 24 de septiembre de 2026.
+Se conserva el PNG exacto de 1983 x 793, sin conversion ni recompresion. Los 20 encuadres fueron ajustados a la nueva distribucion. Se aplica suavizado solo al dibujar las ilustraciones. La ampliacion en pantalla no agrega detalle que no exista en el original.
+Enter / Espacio / flecha derecha: siguiente. Izquierda: anterior. A: automatico. Esc: menu. H desde el menu: repetir historia.

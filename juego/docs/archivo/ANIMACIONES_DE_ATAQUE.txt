@@ -1,0 +1,4 @@
+Animaciones de lanzamiento: 18 poses nuevas (6 por personaje), dibujadas a partir de los sprites existentes. Guardián: brazo atrás y lanzamiento dorado. Alebrije: agacharse, cargar energía y expulsar abanico verde por la boca. Calavera: preparar y lanzar energía morada.
+Preparación de 28 pasos, lanzamiento sincronizado con el comienzo de la cuarta pose y recuperación de 20 pasos. Destello al liberar el poder; dirección mantenida durante el ataque; recibir daño interrumpe la preparación. Colisiones y alcance conservados.
+Arte: arte_fuente/Enemigos_preparacion_lanzamiento_recuperacion.png. Recurso: spr_enemigos_lanzamiento. Cambios: obj_enemy/Create, Step y Draw. Arte generado con ImageGen y conservado en PNG transparente.
+Validación: compilación y revisión de atlas/cronología correctas. Fluidez y equilibrio pendientes de comprobación durante una partida completa.

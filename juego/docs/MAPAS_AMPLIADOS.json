@@ -1,0 +1,34 @@
+[
+  {
+    "room": "Room1",
+    "width": 7168,
+    "height": 960,
+    "routes": 12,
+    "ladders": 12,
+    "enemies": 9
+  },
+  {
+    "room": "rm_barranca",
+    "width": 9216,
+    "height": 960,
+    "routes": 16,
+    "ladders": 16,
+    "enemies": 12
+  },
+  {
+    "room": "rm_templo",
+    "width": 11264,
+    "height": 960,
+    "routes": 20,
+    "ladders": 20,
+    "enemies": 15
+  },
+  {
+    "room": "rm_alebrijes",
+    "width": 13312,
+    "height": 960,
+    "routes": 28,
+    "ladders": 28,
+    "enemies": 21
+  }
+]

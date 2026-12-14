@@ -1,0 +1,1 @@
+mx_material=0;map_floor=true;

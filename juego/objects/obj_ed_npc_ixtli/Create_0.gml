@@ -1,0 +1,1 @@
+event_inherited();art=spr_ixtli;who="Ixtli";words="W/S: escaleras. Espacio y una direccion: salta a la plataforma. M abre el mapa.";depth=-30;

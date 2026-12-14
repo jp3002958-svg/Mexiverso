@@ -1,0 +1,1 @@
+event_inherited();art=spr_vendedora;who="Vendedora";words="Recoge el guitarron y pulsa F para llamar al mariachi.";depth=-30;

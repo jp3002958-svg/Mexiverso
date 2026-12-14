@@ -1,0 +1,3 @@
+Enemigos normales: 4 puntos de vida, aceleración y frenado graduales, persecución con memoria corta y detección de superficies para saltos cercanos. No usan navegación completa por todo el mapa.
+Guardián: disparo dorado directo. Alebrije: abanico de tres proyectiles verdes. Calavera: proyectil morado en arco con gravedad. Aviso de 28 fotogramas antes de disparar y pausas distintas entre ataques. Los disparos nuevos chocan con muros y se eliminan al morir Xkán.
+Los jefes conservan sus patrones. Proyecto compilado correctamente; equilibrio de dificultad y recorrido completo pendientes de prueba jugando. Usa una partida nueva para que todos los enemigos empiecen con la nueva vida.

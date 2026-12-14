@@ -1,0 +1,21 @@
+{
+  "audio": "snd_charro_origen",
+  "duration": 98.8385625,
+  "starts": [
+    0,
+    9.64,
+    14.9,
+    23.82,
+    35.9,
+    39.72,
+    52.94,
+    57.4,
+    63.3,
+    73.56,
+    80.9,
+    88.84,
+    94.46,
+    98.8385625
+  ],
+  "method": "paragraph order and detected silence boundaries; continuous audio clock"
+}

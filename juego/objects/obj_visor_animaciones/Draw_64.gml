@@ -1,0 +1,17 @@
+var _w=display_get_gui_width(),_h=display_get_gui_height();
+var _c=clips[selected];var _ix=floor(playhead) mod array_length(_c.frames);var _f=_c.frames[_ix];
+draw_set_alpha(1);draw_set_color(make_color_rgb(16,21,31));draw_rectangle(0,0,_w,_h,false);
+draw_set_color(c_white);draw_set_halign(fa_left);
+draw_text(24,20,"MEXIVERSO - VISOR DE ANIMACIONES");
+draw_text(24,50,string(selected+1)+" / "+string(array_length(clips))+"   "+_c.label);
+draw_text(24,78,sprite_get_name(_c.spr)+"   Fotograma "+string(_ix+1)+" / "+string(array_length(_c.frames)));
+var _cw=sprite_get_width(_c.spr)/max(1,_c.cols),_ch=sprite_get_height(_c.spr)/max(1,_c.rows);
+var _scale=min((_w-120)/_cw,(_h-240)/_ch)*zoom;var _x=_w*0.5,_y=_h*0.55;
+draw_set_color(make_color_rgb(38,44,56));draw_line(30,_y+_ch*_scale*0.5,_w-30,_y+_ch*_scale*0.5);draw_set_color(c_white);
+if(_c.shader!=-1)shader_set(_c.shader);
+if(_c.cols>0)draw_sprite_part_ext(_c.spr,0,(_f mod _c.cols)*_cw,(_f div _c.cols)*_ch,_cw,_ch,_x-mirror*_cw*_scale*0.5,_y-_ch*_scale*0.5,mirror*_scale,_scale,c_white,1);
+else draw_sprite_ext(_c.spr,_f,_x+mirror*(sprite_get_xoffset(_c.spr)-_cw*0.5)*_scale,_y+(sprite_get_yoffset(_c.spr)-_ch*0.5)*_scale,mirror*_scale,_scale,0,c_white,1);
+shader_reset();draw_set_color(c_white);
+draw_text(24,_h-85,"Izquierda/derecha: animacion | Espacio: pausa | N: siguiente fotograma");
+draw_text(24,_h-60,"Arriba/abajo: zoom | F: voltear | R: reiniciar | Esc: menu");
+draw_text(24,_h-35,paused?"PAUSADO":"REPRODUCIENDO - Vista de poses; los efectos y colisiones se prueban jugando.");

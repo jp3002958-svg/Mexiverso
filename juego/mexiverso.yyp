@@ -1,0 +1,1691 @@
+{
+  "$GMProject": "v1",
+  "%Name": "mexiverso",
+  "AudioGroups": [
+    {
+      "$GMAudioGroup": "v1",
+      "%Name": "audiogroup_default",
+      "exportDir": "",
+      "name": "audiogroup_default",
+      "resourceType": "GMAudioGroup",
+      "resourceVersion": "2.0",
+      "targets": -1
+    }
+  ],
+  "configs": {
+    "children": [],
+    "name": "Default"
+  },
+  "defaultScriptType": 0,
+  "Folders": [
+    {
+      "$GMFolder": "",
+      "%Name": "Audio",
+      "folderPath": "folders/Audio.yy",
+      "name": "Audio",
+      "resourceType": "GMFolder",
+      "resourceVersion": "2.0"
+    },
+    {
+      "$GMFolder": "",
+      "%Name": "Historia",
+      "folderPath": "folders/Audio/Historia.yy",
+      "name": "Historia",
+      "resourceType": "GMFolder",
+      "resourceVersion": "2.0"
+    },
+    {
+      "$GMFolder": "",
+      "%Name": "Musica",
+      "folderPath": "folders/Audio/Musica.yy",
+      "name": "Musica",
+      "resourceType": "GMFolder",
+      "resourceVersion": "2.0"
+    },
+    {
+      "$GMFolder": "",
+      "%Name": "Objects",
+      "folderPath": "folders/Objects.yy",
+      "name": "Objects",
+      "resourceType": "GMFolder",
+      "resourceVersion": "2.0"
+    },
+    {
+      "$GMFolder": "",
+      "%Name": "Combate",
+      "folderPath": "folders/Objects/Combate.yy",
+      "name": "Combate",
+      "resourceType": "GMFolder",
+      "resourceVersion": "2.0"
+    },
+    {
+      "$GMFolder": "",
+      "%Name": "Control",
+      "folderPath": "folders/Objects/Control.yy",
+      "name": "Control",
+      "resourceType": "GMFolder",
+      "resourceVersion": "2.0"
+    },
+    {
+      "$GMFolder": "",
+      "%Name": "Efectos",
+      "folderPath": "folders/Objects/Efectos.yy",
+      "name": "Efectos",
+      "resourceType": "GMFolder",
+      "resourceVersion": "2.0"
+    },
+    {
+      "$GMFolder": "",
+      "%Name": "Interfaz",
+      "folderPath": "folders/Objects/Interfaz.yy",
+      "name": "Interfaz",
+      "resourceType": "GMFolder",
+      "resourceVersion": "2.0"
+    },
+    {
+      "$GMFolder": "",
+      "%Name": "Nivel",
+      "folderPath": "folders/Objects/Nivel.yy",
+      "name": "Nivel",
+      "resourceType": "GMFolder",
+      "resourceVersion": "2.0"
+    },
+    {
+      "$GMFolder": "",
+      "%Name": "Decoracion",
+      "folderPath": "folders/Objects/Nivel/Decoracion.yy",
+      "name": "Decoracion",
+      "resourceType": "GMFolder",
+      "resourceVersion": "2.0"
+    },
+    {
+      "$GMFolder": "",
+      "%Name": "Escaleras",
+      "folderPath": "folders/Objects/Nivel/Escaleras.yy",
+      "name": "Escaleras",
+      "resourceType": "GMFolder",
+      "resourceVersion": "2.0"
+    },
+    {
+      "$GMFolder": "",
+      "%Name": "Interactivos",
+      "folderPath": "folders/Objects/Nivel/Interactivos.yy",
+      "name": "Interactivos",
+      "resourceType": "GMFolder",
+      "resourceVersion": "2.0"
+    },
+    {
+      "$GMFolder": "",
+      "%Name": "Terreno",
+      "folderPath": "folders/Objects/Nivel/Terreno.yy",
+      "name": "Terreno",
+      "resourceType": "GMFolder",
+      "resourceVersion": "2.0"
+    },
+    {
+      "$GMFolder": "",
+      "%Name": "Personajes",
+      "folderPath": "folders/Objects/Personajes.yy",
+      "name": "Personajes",
+      "resourceType": "GMFolder",
+      "resourceVersion": "2.0"
+    },
+    {
+      "$GMFolder": "",
+      "%Name": "Jugador",
+      "folderPath": "folders/Objects/Personajes/Jugador.yy",
+      "name": "Jugador",
+      "resourceType": "GMFolder",
+      "resourceVersion": "2.0"
+    },
+    {
+      "$GMFolder": "",
+      "%Name": "NPC",
+      "folderPath": "folders/Objects/Personajes/NPC.yy",
+      "name": "NPC",
+      "resourceType": "GMFolder",
+      "resourceVersion": "2.0"
+    },
+    {
+      "$GMFolder": "",
+      "%Name": "Rooms",
+      "folderPath": "folders/Rooms.yy",
+      "name": "Rooms",
+      "resourceType": "GMFolder",
+      "resourceVersion": "2.0"
+    },
+    {
+      "$GMFolder": "",
+      "%Name": "00_Inicio",
+      "folderPath": "folders/Rooms/00_Inicio.yy",
+      "name": "00_Inicio",
+      "resourceType": "GMFolder",
+      "resourceVersion": "2.0"
+    },
+    {
+      "$GMFolder": "",
+      "%Name": "01_San_Lucero",
+      "folderPath": "folders/Rooms/01_San_Lucero.yy",
+      "name": "01_San_Lucero",
+      "resourceType": "GMFolder",
+      "resourceVersion": "2.0"
+    },
+    {
+      "$GMFolder": "",
+      "%Name": "02_Regiones",
+      "folderPath": "folders/Rooms/02_Regiones.yy",
+      "name": "02_Regiones",
+      "resourceType": "GMFolder",
+      "resourceVersion": "2.0"
+    },
+    {
+      "$GMFolder": "",
+      "%Name": "03_Arenas",
+      "folderPath": "folders/Rooms/03_Arenas.yy",
+      "name": "03_Arenas",
+      "resourceType": "GMFolder",
+      "resourceVersion": "2.0"
+    },
+    {
+      "$GMFolder": "",
+      "%Name": "Scripts",
+      "folderPath": "folders/Scripts.yy",
+      "name": "Scripts",
+      "resourceType": "GMFolder",
+      "resourceVersion": "2.0"
+    },
+    {
+      "$GMFolder": "",
+      "%Name": "Audio",
+      "folderPath": "folders/Scripts/Audio.yy",
+      "name": "Audio",
+      "resourceType": "GMFolder",
+      "resourceVersion": "2.0"
+    },
+    {
+      "$GMFolder": "",
+      "%Name": "Camara",
+      "folderPath": "folders/Scripts/Camara.yy",
+      "name": "Camara",
+      "resourceType": "GMFolder",
+      "resourceVersion": "2.0"
+    },
+    {
+      "$GMFolder": "",
+      "%Name": "Campana",
+      "folderPath": "folders/Scripts/Campana.yy",
+      "name": "Campana",
+      "resourceType": "GMFolder",
+      "resourceVersion": "2.0"
+    },
+    {
+      "$GMFolder": "",
+      "%Name": "Combate",
+      "folderPath": "folders/Scripts/Combate.yy",
+      "name": "Combate",
+      "resourceType": "GMFolder",
+      "resourceVersion": "2.0"
+    },
+    {
+      "$GMFolder": "",
+      "%Name": "Guardado",
+      "folderPath": "folders/Scripts/Guardado.yy",
+      "name": "Guardado",
+      "resourceType": "GMFolder",
+      "resourceVersion": "2.0"
+    },
+    {
+      "$GMFolder": "",
+      "%Name": "Movimiento",
+      "folderPath": "folders/Scripts/Movimiento.yy",
+      "name": "Movimiento",
+      "resourceType": "GMFolder",
+      "resourceVersion": "2.0"
+    },
+    {
+      "$GMFolder": "",
+      "%Name": "Niveles",
+      "folderPath": "folders/Scripts/Niveles.yy",
+      "name": "Niveles",
+      "resourceType": "GMFolder",
+      "resourceVersion": "2.0"
+    },
+    {
+      "$GMFolder": "",
+      "%Name": "Renderizado",
+      "folderPath": "folders/Scripts/Renderizado.yy",
+      "name": "Renderizado",
+      "resourceType": "GMFolder",
+      "resourceVersion": "2.0"
+    },
+    {
+      "$GMFolder": "",
+      "%Name": "Shaders",
+      "folderPath": "folders/Shaders.yy",
+      "name": "Shaders",
+      "resourceType": "GMFolder",
+      "resourceVersion": "2.0"
+    },
+    {
+      "$GMFolder": "",
+      "%Name": "Transparencia",
+      "folderPath": "folders/Shaders/Transparencia.yy",
+      "name": "Transparencia",
+      "resourceType": "GMFolder",
+      "resourceVersion": "2.0"
+    },
+    {
+      "$GMFolder": "",
+      "%Name": "Sprites",
+      "folderPath": "folders/Sprites.yy",
+      "name": "Sprites",
+      "resourceType": "GMFolder",
+      "resourceVersion": "2.0"
+    },
+    {
+      "$GMFolder": "",
+      "%Name": "Combate",
+      "folderPath": "folders/Sprites/Combate.yy",
+      "name": "Combate",
+      "resourceType": "GMFolder",
+      "resourceVersion": "2.0"
+    },
+    {
+      "$GMFolder": "",
+      "%Name": "Escenarios",
+      "folderPath": "folders/Sprites/Escenarios.yy",
+      "name": "Escenarios",
+      "resourceType": "GMFolder",
+      "resourceVersion": "2.0"
+    },
+    {
+      "$GMFolder": "",
+      "%Name": "Interfaz",
+      "folderPath": "folders/Sprites/Interfaz.yy",
+      "name": "Interfaz",
+      "resourceType": "GMFolder",
+      "resourceVersion": "2.0"
+    },
+    {
+      "$GMFolder": "",
+      "%Name": "Personajes",
+      "folderPath": "folders/Sprites/Personajes.yy",
+      "name": "Personajes",
+      "resourceType": "GMFolder",
+      "resourceVersion": "2.0"
+    },
+    {
+      "$GMFolder": "",
+      "%Name": "Combate",
+      "folderPath": "folders/Audio/Combate.yy",
+      "name": "Combate",
+      "resourceType": "GMFolder",
+      "resourceVersion": "2.0"
+    },
+    {
+      "$GMFolder": "",
+      "%Name": "03_Enemigos",
+      "folderPath": "folders/Sprites/03_Enemigos.yy",
+      "name": "03_Enemigos",
+      "resourceType": "GMFolder",
+      "resourceVersion": "2.0"
+    },
+    {
+      "$GMFolder": "",
+      "%Name": "05_NPC",
+      "folderPath": "folders/Sprites/05_NPC.yy",
+      "name": "05_NPC",
+      "resourceType": "GMFolder",
+      "resourceVersion": "2.0"
+    },
+    {
+      "$GMFolder": "",
+      "%Name": "08_Escenario",
+      "folderPath": "folders/Sprites/08_Escenario.yy",
+      "name": "08_Escenario",
+      "resourceType": "GMFolder",
+      "resourceVersion": "2.0"
+    },
+    {
+      "$GMFolder": "",
+      "%Name": "Bloques_y_decoracion",
+      "folderPath": "folders/Sprites/08_Escenario/Bloques_y_decoracion.yy",
+      "name": "Bloques_y_decoracion",
+      "resourceType": "GMFolder",
+      "resourceVersion": "2.0"
+    },
+    {
+      "$GMFolder": "",
+      "%Name": "90_Mascaras_y_base",
+      "folderPath": "folders/Sprites/90_Mascaras_y_base.yy",
+      "name": "90_Mascaras_y_base",
+      "resourceType": "GMFolder",
+      "resourceVersion": "2.0"
+    },
+    {
+      "$GMFolder": "",
+      "%Name": "04_Jefes",
+      "folderPath": "folders/Sprites/04_Jefes.yy",
+      "name": "04_Jefes",
+      "resourceType": "GMFolder",
+      "resourceVersion": "2.0"
+    },
+    {
+      "$GMFolder": "",
+      "%Name": "Atlas_compartidos",
+      "folderPath": "folders/Sprites/04_Jefes/Atlas_compartidos.yy",
+      "name": "Atlas_compartidos",
+      "resourceType": "GMFolder",
+      "resourceVersion": "2.0"
+    },
+    {
+      "$GMFolder": "",
+      "%Name": "06_Historia",
+      "folderPath": "folders/Sprites/06_Historia.yy",
+      "name": "06_Historia",
+      "resourceType": "GMFolder",
+      "resourceVersion": "2.0"
+    },
+    {
+      "$GMFolder": "",
+      "%Name": "Version_anterior",
+      "folderPath": "folders/Sprites/06_Historia/Version_anterior.yy",
+      "name": "Version_anterior",
+      "resourceType": "GMFolder",
+      "resourceVersion": "2.0"
+    },
+    {
+      "$GMFolder": "",
+      "%Name": "07_Interfaz",
+      "folderPath": "folders/Sprites/07_Interfaz.yy",
+      "name": "07_Interfaz",
+      "resourceType": "GMFolder",
+      "resourceVersion": "2.0"
+    },
+    {
+      "$GMFolder": "",
+      "%Name": "02_Mariachi",
+      "folderPath": "folders/Sprites/02_Mariachi.yy",
+      "name": "02_Mariachi",
+      "resourceType": "GMFolder",
+      "resourceVersion": "2.0"
+    },
+    {
+      "$GMFolder": "",
+      "%Name": "Fondos_y_referencias",
+      "folderPath": "folders/Sprites/08_Escenario/Fondos_y_referencias.yy",
+      "name": "Fondos_y_referencias",
+      "resourceType": "GMFolder",
+      "resourceVersion": "2.0"
+    },
+    {
+      "$GMFolder": "",
+      "%Name": "01_Xkan",
+      "folderPath": "folders/Sprites/01_Xkan.yy",
+      "name": "01_Xkan",
+      "resourceType": "GMFolder",
+      "resourceVersion": "2.0"
+    },
+    {
+      "$GMFolder": "",
+      "%Name": "Version_anterior",
+      "folderPath": "folders/Sprites/01_Xkan/Version_anterior.yy",
+      "name": "Version_anterior",
+      "resourceType": "GMFolder",
+      "resourceVersion": "2.0"
+    },
+    {
+      "$GMFolder": "",
+      "%Name": "Actuales",
+      "folderPath": "folders/Sprites/01_Xkan/Actuales.yy",
+      "name": "Actuales",
+      "resourceType": "GMFolder",
+      "resourceVersion": "2.0"
+    },
+    {
+      "$GMFolder": "",
+      "%Name": "Introduccion",
+      "folderPath": "folders/Sprites/06_Historia/Introduccion.yy",
+      "name": "Introduccion",
+      "resourceType": "GMFolder",
+      "resourceVersion": "2.0"
+    },
+    {
+      "$GMFolder": "",
+      "%Name": "Origen_Charro",
+      "folderPath": "folders/Sprites/06_Historia/Origen_Charro.yy",
+      "name": "Origen_Charro",
+      "resourceType": "GMFolder",
+      "resourceVersion": "2.0"
+    },
+    {
+      "$GMFolder": "",
+      "%Name": "Charro_Negro",
+      "folderPath": "folders/Sprites/04_Jefes/Charro_Negro.yy",
+      "name": "Charro_Negro",
+      "resourceType": "GMFolder",
+      "resourceVersion": "2.0"
+    },
+    {
+      "$GMFolder": "",
+      "%Name": "99_Herramientas",
+      "folderPath": "folders/Objects/99_Herramientas.yy",
+      "name": "99_Herramientas",
+      "resourceType": "GMFolder",
+      "resourceVersion": "2.0"
+    },
+    {
+      "$GMFolder": "",
+      "%Name": "99_Herramientas",
+      "folderPath": "folders/Rooms/99_Herramientas.yy",
+      "name": "99_Herramientas",
+      "resourceType": "GMFolder",
+      "resourceVersion": "2.0"
+    },
+    {
+      "$GMFolder": "",
+      "%Name": "02_Canales",
+      "name": "02_Canales",
+      "folderPath": "folders/Rooms/02_Canales.yy",
+      "resourceType": "GMFolder",
+      "resourceVersion": "2.0"
+    },
+    {
+      "$GMFolder": "",
+      "%Name": "03_Bosque_Nahual",
+      "name": "03_Bosque_Nahual",
+      "folderPath": "folders/Rooms/03_Bosque_Nahual.yy",
+      "resourceType": "GMFolder",
+      "resourceVersion": "2.0"
+    },
+    {
+      "$GMFolder": "",
+      "%Name": "04_Reino_Alebrijes",
+      "name": "04_Reino_Alebrijes",
+      "folderPath": "folders/Rooms/04_Reino_Alebrijes.yy",
+      "resourceType": "GMFolder",
+      "resourceVersion": "2.0"
+    },
+    {
+      "$GMFolder": "",
+      "%Name": "La_Llorona",
+      "name": "La_Llorona",
+      "folderPath": "folders/Sprites/04_Jefes/La_Llorona.yy",
+      "resourceType": "GMFolder",
+      "resourceVersion": "2.0"
+    },
+    {
+      "$GMFolder": "",
+      "%Name": "Nahual",
+      "name": "Nahual",
+      "folderPath": "folders/Sprites/04_Jefes/Nahual.yy",
+      "resourceType": "GMFolder",
+      "resourceVersion": "2.0"
+    },
+    {
+      "$GMFolder": "",
+      "%Name": "Alebrije_Ancestral",
+      "name": "Alebrije_Ancestral",
+      "folderPath": "folders/Sprites/04_Jefes/Alebrije_Ancestral.yy",
+      "resourceType": "GMFolder",
+      "resourceVersion": "2.0"
+    },
+    {
+      "$GMFolder": "",
+      "%Name": "Controles",
+      "name": "Controles",
+      "folderPath": "folders/Scripts/Controles.yy",
+      "resourceType": "GMFolder",
+      "resourceVersion": "2.0"
+    }
+  ],
+  "ForcedPrefabProjectReferences": [],
+  "IncludedFiles": [],
+  "isEcma": false,
+  "LibraryEmitters": [],
+  "MetaData": {
+    "IDEVersion": "2026.0.0.16"
+  },
+  "name": "mexiverso",
+  "resources": [
+    {
+      "id": {
+        "name": "obj_ed_antorcha",
+        "path": "objects/obj_ed_antorcha/obj_ed_antorcha.yy"
+      }
+    },
+    {
+      "id": {
+        "name": "obj_ed_arbol",
+        "path": "objects/obj_ed_arbol/obj_ed_arbol.yy"
+      }
+    },
+    {
+      "id": {
+        "name": "obj_ed_bloque_cueva",
+        "path": "objects/obj_ed_bloque_cueva/obj_ed_bloque_cueva.yy"
+      }
+    },
+    {
+      "id": {
+        "name": "obj_ed_bloque_madera",
+        "path": "objects/obj_ed_bloque_madera/obj_ed_bloque_madera.yy"
+      }
+    },
+    {
+      "id": {
+        "name": "obj_ed_bloque_piedra",
+        "path": "objects/obj_ed_bloque_piedra/obj_ed_bloque_piedra.yy"
+      }
+    },
+    {
+      "id": {
+        "name": "obj_ed_bloque_templo",
+        "path": "objects/obj_ed_bloque_templo/obj_ed_bloque_templo.yy"
+      }
+    },
+    {
+      "id": {
+        "name": "obj_ed_bloque_tierra",
+        "path": "objects/obj_ed_bloque_tierra/obj_ed_bloque_tierra.yy"
+      }
+    },
+    {
+      "id": {
+        "name": "obj_ed_casa",
+        "path": "objects/obj_ed_casa/obj_ed_casa.yy"
+      }
+    },
+    {
+      "id": {
+        "name": "obj_ed_columna",
+        "path": "objects/obj_ed_columna/obj_ed_columna.yy"
+      }
+    },
+    {
+      "id": {
+        "name": "obj_ed_escalera",
+        "path": "objects/obj_ed_escalera/obj_ed_escalera.yy"
+      }
+    },
+    {
+      "id": {
+        "name": "obj_ed_guardado",
+        "path": "objects/obj_ed_guardado/obj_ed_guardado.yy"
+      }
+    },
+    {
+      "id": {
+        "name": "obj_ed_guitarron",
+        "path": "objects/obj_ed_guitarron/obj_ed_guitarron.yy"
+      }
+    },
+    {
+      "id": {
+        "name": "obj_ed_mercado",
+        "path": "objects/obj_ed_mercado/obj_ed_mercado.yy"
+      }
+    },
+    {
+      "id": {
+        "name": "obj_ed_npc_anciana",
+        "path": "objects/obj_ed_npc_anciana/obj_ed_npc_anciana.yy"
+      }
+    },
+    {
+      "id": {
+        "name": "obj_ed_npc_guardian",
+        "path": "objects/obj_ed_npc_guardian/obj_ed_npc_guardian.yy"
+      }
+    },
+    {
+      "id": {
+        "name": "obj_ed_npc_ixtli",
+        "path": "objects/obj_ed_npc_ixtli/obj_ed_npc_ixtli.yy"
+      }
+    },
+    {
+      "id": {
+        "name": "obj_ed_npc_vendedora",
+        "path": "objects/obj_ed_npc_vendedora/obj_ed_npc_vendedora.yy"
+      }
+    },
+    {
+      "id": {
+        "name": "obj_ed_puerta_jefe",
+        "path": "objects/obj_ed_puerta_jefe/obj_ed_puerta_jefe.yy"
+      }
+    },
+    {
+      "id": {
+        "name": "obj_enemy",
+        "path": "objects/obj_enemy/obj_enemy.yy"
+      }
+    },
+    {
+      "id": {
+        "name": "obj_fx",
+        "path": "objects/obj_fx/obj_fx.yy"
+      }
+    },
+    {
+      "id": {
+        "name": "obj_intro",
+        "path": "objects/obj_intro/obj_intro.yy"
+      }
+    },
+    {
+      "id": {
+        "name": "obj_ladder_lucero",
+        "path": "objects/obj_ladder_lucero/obj_ladder_lucero.yy"
+      }
+    },
+    {
+      "id": {
+        "name": "obj_menu",
+        "path": "objects/obj_menu/obj_menu.yy"
+      }
+    },
+    {
+      "id": {
+        "name": "obj_npc",
+        "path": "objects/obj_npc/obj_npc.yy"
+      }
+    },
+    {
+      "id": {
+        "name": "obj_pickup",
+        "path": "objects/obj_pickup/obj_pickup.yy"
+      }
+    },
+    {
+      "id": {
+        "name": "obj_player",
+        "path": "objects/obj_player/obj_player.yy"
+      }
+    },
+    {
+      "id": {
+        "name": "obj_poder",
+        "path": "objects/obj_poder/obj_poder.yy"
+      }
+    },
+    {
+      "id": {
+        "name": "obj_solid",
+        "path": "objects/obj_solid/obj_solid.yy"
+      }
+    },
+    {
+      "id": {
+        "name": "obj_world",
+        "path": "objects/obj_world/obj_world.yy"
+      }
+    },
+    {
+      "id": {
+        "name": "rm_alebrijes",
+        "path": "rooms/rm_alebrijes/rm_alebrijes.yy"
+      }
+    },
+    {
+      "id": {
+        "name": "rm_arena_alebrije",
+        "path": "rooms/rm_arena_alebrije/rm_arena_alebrije.yy"
+      }
+    },
+    {
+      "id": {
+        "name": "rm_arena_charro",
+        "path": "rooms/rm_arena_charro/rm_arena_charro.yy"
+      }
+    },
+    {
+      "id": {
+        "name": "rm_arena_llorona",
+        "path": "rooms/rm_arena_llorona/rm_arena_llorona.yy"
+      }
+    },
+    {
+      "id": {
+        "name": "rm_arena_nahual",
+        "path": "rooms/rm_arena_nahual/rm_arena_nahual.yy"
+      }
+    },
+    {
+      "id": {
+        "name": "rm_barranca",
+        "path": "rooms/rm_barranca/rm_barranca.yy"
+      }
+    },
+    {
+      "id": {
+        "name": "rm_intro",
+        "path": "rooms/rm_intro/rm_intro.yy"
+      }
+    },
+    {
+      "id": {
+        "name": "rm_menu",
+        "path": "rooms/rm_menu/rm_menu.yy"
+      }
+    },
+    {
+      "id": {
+        "name": "rm_templo",
+        "path": "rooms/rm_templo/rm_templo.yy"
+      }
+    },
+    {
+      "id": {
+        "name": "Room1",
+        "path": "rooms/Room1/Room1.yy"
+      }
+    },
+    {
+      "id": {
+        "name": "scr_lucero_grid",
+        "path": "scripts/scr_lucero_grid/scr_lucero_grid.yy"
+      }
+    },
+    {
+      "id": {
+        "name": "scr_motion",
+        "path": "scripts/scr_motion/scr_motion.yy"
+      }
+    },
+    {
+      "id": {
+        "name": "scr_session",
+        "path": "scripts/scr_session/scr_session.yy"
+      }
+    },
+    {
+      "id": {
+        "name": "sh_chroma",
+        "path": "shaders/sh_chroma/sh_chroma.yy"
+      }
+    },
+    {
+      "id": {
+        "name": "sh_mariachi_key",
+        "path": "shaders/sh_mariachi_key/sh_mariachi_key.yy"
+      }
+    },
+    {
+      "id": {
+        "name": "snd_narracion_historia",
+        "path": "sounds/snd_narracion_historia/snd_narracion_historia.yy"
+      }
+    },
+    {
+      "id": {
+        "name": "spr_alebrije",
+        "path": "sprites/spr_alebrije/spr_alebrije.yy"
+      }
+    },
+    {
+      "id": {
+        "name": "spr_anciana",
+        "path": "sprites/spr_anciana/spr_anciana.yy"
+      }
+    },
+    {
+      "id": {
+        "name": "spr_arbol",
+        "path": "sprites/spr_arbol/spr_arbol.yy"
+      }
+    },
+    {
+      "id": {
+        "name": "spr_block",
+        "path": "sprites/spr_block/spr_block.yy"
+      }
+    },
+    {
+      "id": {
+        "name": "spr_brasero",
+        "path": "sprites/spr_brasero/spr_brasero.yy"
+      }
+    },
+    {
+      "id": {
+        "name": "spr_cactus",
+        "path": "sprites/spr_cactus/spr_cactus.yy"
+      }
+    },
+    {
+      "id": {
+        "name": "spr_caja",
+        "path": "sprites/spr_caja/spr_caja.yy"
+      }
+    },
+    {
+      "id": {
+        "name": "spr_calavera",
+        "path": "sprites/spr_calavera/spr_calavera.yy"
+      }
+    },
+    {
+      "id": {
+        "name": "spr_campesino",
+        "path": "sprites/spr_campesino/spr_campesino.yy"
+      }
+    },
+    {
+      "id": {
+        "name": "spr_casa",
+        "path": "sprites/spr_casa/spr_casa.yy"
+      }
+    },
+    {
+      "id": {
+        "name": "spr_columna",
+        "path": "sprites/spr_columna/spr_columna.yy"
+      }
+    },
+    {
+      "id": {
+        "name": "spr_combate_animado",
+        "path": "sprites/spr_combate_animado/spr_combate_animado.yy"
+      }
+    },
+    {
+      "id": {
+        "name": "spr_enemy",
+        "path": "sprites/spr_enemy/spr_enemy.yy"
+      }
+    },
+    {
+      "id": {
+        "name": "spr_flores",
+        "path": "sprites/spr_flores/spr_flores.yy"
+      }
+    },
+    {
+      "id": {
+        "name": "spr_greca",
+        "path": "sprites/spr_greca/spr_greca.yy"
+      }
+    },
+    {
+      "id": {
+        "name": "spr_guardian",
+        "path": "sprites/spr_guardian/spr_guardian.yy"
+      }
+    },
+    {
+      "id": {
+        "name": "spr_hierba",
+        "path": "sprites/spr_hierba/spr_hierba.yy"
+      }
+    },
+    {
+      "id": {
+        "name": "spr_historia",
+        "path": "sprites/spr_historia/spr_historia.yy"
+      }
+    },
+    {
+      "id": {
+        "name": "spr_ixtli",
+        "path": "sprites/spr_ixtli/spr_ixtli.yy"
+      }
+    },
+    {
+      "id": {
+        "name": "spr_jefes_atlas",
+        "path": "sprites/spr_jefes_atlas/spr_jefes_atlas.yy"
+      }
+    },
+    {
+      "id": {
+        "name": "spr_lucero_relieve",
+        "path": "sprites/spr_lucero_relieve/spr_lucero_relieve.yy"
+      }
+    },
+    {
+      "id": {
+        "name": "spr_maceta",
+        "path": "sprites/spr_maceta/spr_maceta.yy"
+      }
+    },
+    {
+      "id": {
+        "name": "spr_mapa_leyendas",
+        "path": "sprites/spr_mapa_leyendas/spr_mapa_leyendas.yy"
+      }
+    },
+    {
+      "id": {
+        "name": "spr_mariachi_nuevo",
+        "path": "sprites/spr_mariachi_nuevo/spr_mariachi_nuevo.yy"
+      }
+    },
+    {
+      "id": {
+        "name": "spr_menu_portada",
+        "path": "sprites/spr_menu_portada/spr_menu_portada.yy"
+      }
+    },
+    {
+      "id": {
+        "name": "spr_mercado",
+        "path": "sprites/spr_mercado/spr_mercado.yy"
+      }
+    },
+    {
+      "id": {
+        "name": "spr_murcielago",
+        "path": "sprites/spr_murcielago/spr_murcielago.yy"
+      }
+    },
+    {
+      "id": {
+        "name": "spr_nino",
+        "path": "sprites/spr_nino/spr_nino.yy"
+      }
+    },
+    {
+      "id": {
+        "name": "spr_panorama",
+        "path": "sprites/spr_panorama/spr_panorama.yy"
+      }
+    },
+    {
+      "id": {
+        "name": "spr_papel_picado",
+        "path": "sprites/spr_papel_picado/spr_papel_picado.yy"
+      }
+    },
+    {
+      "id": {
+        "name": "spr_piedra",
+        "path": "sprites/spr_piedra/spr_piedra.yy"
+      }
+    },
+    {
+      "id": {
+        "name": "spr_player",
+        "path": "sprites/spr_player/spr_player.yy"
+      }
+    },
+    {
+      "id": {
+        "name": "spr_portal",
+        "path": "sprites/spr_portal/spr_portal.yy"
+      }
+    },
+    {
+      "id": {
+        "name": "spr_puente",
+        "path": "sprites/spr_puente/spr_puente.yy"
+      }
+    },
+    {
+      "id": {
+        "name": "spr_san_lucero_fondo",
+        "path": "sprites/spr_san_lucero_fondo/spr_san_lucero_fondo.yy"
+      }
+    },
+    {
+      "id": {
+        "name": "spr_san_lucero_mapa",
+        "path": "sprites/spr_san_lucero_mapa/spr_san_lucero_mapa.yy"
+      }
+    },
+    {
+      "id": {
+        "name": "spr_tierra",
+        "path": "sprites/spr_tierra/spr_tierra.yy"
+      }
+    },
+    {
+      "id": {
+        "name": "spr_ui_calavera_ui",
+        "path": "sprites/spr_ui_calavera_ui/spr_ui_calavera_ui.yy"
+      }
+    },
+    {
+      "id": {
+        "name": "spr_ui_cofre_abierto",
+        "path": "sprites/spr_ui_cofre_abierto/spr_ui_cofre_abierto.yy"
+      }
+    },
+    {
+      "id": {
+        "name": "spr_ui_cofre",
+        "path": "sprites/spr_ui_cofre/spr_ui_cofre.yy"
+      }
+    },
+    {
+      "id": {
+        "name": "spr_ui_corazon_vacio",
+        "path": "sprites/spr_ui_corazon_vacio/spr_ui_corazon_vacio.yy"
+      }
+    },
+    {
+      "id": {
+        "name": "spr_ui_corazon",
+        "path": "sprites/spr_ui_corazon/spr_ui_corazon.yy"
+      }
+    },
+    {
+      "id": {
+        "name": "spr_ui_corte",
+        "path": "sprites/spr_ui_corte/spr_ui_corte.yy"
+      }
+    },
+    {
+      "id": {
+        "name": "spr_ui_flor",
+        "path": "sprites/spr_ui_flor/spr_ui_flor.yy"
+      }
+    },
+    {
+      "id": {
+        "name": "spr_ui_impacto",
+        "path": "sprites/spr_ui_impacto/spr_ui_impacto.yy"
+      }
+    },
+    {
+      "id": {
+        "name": "spr_ui_llave",
+        "path": "sprites/spr_ui_llave/spr_ui_llave.yy"
+      }
+    },
+    {
+      "id": {
+        "name": "spr_ui_magia",
+        "path": "sprites/spr_ui_magia/spr_ui_magia.yy"
+      }
+    },
+    {
+      "id": {
+        "name": "spr_ui_marca",
+        "path": "sprites/spr_ui_marca/spr_ui_marca.yy"
+      }
+    },
+    {
+      "id": {
+        "name": "spr_ui_moneda",
+        "path": "sprites/spr_ui_moneda/spr_ui_moneda.yy"
+      }
+    },
+    {
+      "id": {
+        "name": "spr_ui_pergamino",
+        "path": "sprites/spr_ui_pergamino/spr_ui_pergamino.yy"
+      }
+    },
+    {
+      "id": {
+        "name": "spr_ui_pluma",
+        "path": "sprites/spr_ui_pluma/spr_ui_pluma.yy"
+      }
+    },
+    {
+      "id": {
+        "name": "spr_ui_retrato",
+        "path": "sprites/spr_ui_retrato/spr_ui_retrato.yy"
+      }
+    },
+    {
+      "id": {
+        "name": "spr_ui_sol",
+        "path": "sprites/spr_ui_sol/spr_ui_sol.yy"
+      }
+    },
+    {
+      "id": {
+        "name": "spr_vendedora",
+        "path": "sprites/spr_vendedora/spr_vendedora.yy"
+      }
+    },
+    {
+      "id": {
+        "name": "spr_xkan_attack",
+        "path": "sprites/spr_xkan_attack/spr_xkan_attack.yy"
+      }
+    },
+    {
+      "id": {
+        "name": "spr_xkan_death",
+        "path": "sprites/spr_xkan_death/spr_xkan_death.yy"
+      }
+    },
+    {
+      "id": {
+        "name": "spr_xkan_hurt",
+        "path": "sprites/spr_xkan_hurt/spr_xkan_hurt.yy"
+      }
+    },
+    {
+      "id": {
+        "name": "spr_xkan_idle",
+        "path": "sprites/spr_xkan_idle/spr_xkan_idle.yy"
+      }
+    },
+    {
+      "id": {
+        "name": "spr_xkan_jump",
+        "path": "sprites/spr_xkan_jump/spr_xkan_jump.yy"
+      }
+    },
+    {
+      "id": {
+        "name": "spr_xkan_nuevo",
+        "path": "sprites/spr_xkan_nuevo/spr_xkan_nuevo.yy"
+      }
+    },
+    {
+      "id": {
+        "name": "spr_xkan_run",
+        "path": "sprites/spr_xkan_run/spr_xkan_run.yy"
+      }
+    },
+    {
+      "id": {
+        "name": "obj_enemy_shot",
+        "path": "objects/obj_enemy_shot/obj_enemy_shot.yy"
+      }
+    },
+    {
+      "id": {
+        "name": "spr_enemigos_lanzamiento",
+        "path": "sprites/spr_enemigos_lanzamiento/spr_enemigos_lanzamiento.yy"
+      }
+    },
+    {
+      "id": {
+        "name": "snd_aventura_san_lucero",
+        "path": "sounds/snd_aventura_san_lucero/snd_aventura_san_lucero.yy"
+      }
+    },
+    {
+      "id": {
+        "name": "spr_xkan_escalera",
+        "path": "sprites/spr_xkan_escalera/spr_xkan_escalera.yy"
+      }
+    },
+    {
+      "id": {
+        "name": "snd_mariachi_invocado",
+        "path": "sounds/snd_mariachi_invocado/snd_mariachi_invocado.yy"
+      }
+    },
+    {
+      "id": {
+        "name": "scr_combat",
+        "path": "scripts/scr_combat/scr_combat.yy"
+      }
+    },
+    {
+      "id": {
+        "name": "scr_terrain_render",
+        "path": "scripts/scr_terrain_render/scr_terrain_render.yy"
+      }
+    },
+    {
+      "id": {
+        "name": "scr_audio",
+        "path": "scripts/scr_audio/scr_audio.yy"
+      }
+    },
+    {
+      "id": {
+        "name": "scr_campaign",
+        "path": "scripts/scr_campaign/scr_campaign.yy"
+      }
+    },
+    {
+      "id": {
+        "name": "scr_camera",
+        "path": "scripts/scr_camera/scr_camera.yy"
+      }
+    },
+    {
+      "id": {
+        "name": "spr_ciudad_charro",
+        "path": "sprites/spr_ciudad_charro/spr_ciudad_charro.yy"
+      }
+    },
+    {
+      "id": {
+        "name": "snd_charro_inicio_01",
+        "path": "sounds/snd_charro_inicio_01/snd_charro_inicio_01.yy"
+      }
+    },
+    {
+      "id": {
+        "name": "snd_charro_inicio_02",
+        "path": "sounds/snd_charro_inicio_02/snd_charro_inicio_02.yy"
+      }
+    },
+    {
+      "id": {
+        "name": "snd_charro_inicio_03",
+        "path": "sounds/snd_charro_inicio_03/snd_charro_inicio_03.yy"
+      }
+    },
+    {
+      "id": {
+        "name": "snd_charro_inicio_04",
+        "path": "sounds/snd_charro_inicio_04/snd_charro_inicio_04.yy"
+      }
+    },
+    {
+      "id": {
+        "name": "snd_charro_combate_01",
+        "path": "sounds/snd_charro_combate_01/snd_charro_combate_01.yy"
+      }
+    },
+    {
+      "id": {
+        "name": "snd_charro_combate_02",
+        "path": "sounds/snd_charro_combate_02/snd_charro_combate_02.yy"
+      }
+    },
+    {
+      "id": {
+        "name": "snd_charro_combate_03",
+        "path": "sounds/snd_charro_combate_03/snd_charro_combate_03.yy"
+      }
+    },
+    {
+      "id": {
+        "name": "snd_charro_combate_04",
+        "path": "sounds/snd_charro_combate_04/snd_charro_combate_04.yy"
+      }
+    },
+    {
+      "id": {
+        "name": "snd_charro_combate_05",
+        "path": "sounds/snd_charro_combate_05/snd_charro_combate_05.yy"
+      }
+    },
+    {
+      "id": {
+        "name": "snd_charro_combate_06",
+        "path": "sounds/snd_charro_combate_06/snd_charro_combate_06.yy"
+      }
+    },
+    {
+      "id": {
+        "name": "scr_charro_voice",
+        "path": "scripts/scr_charro_voice/scr_charro_voice.yy"
+      }
+    },
+    {
+      "id": {
+        "name": "spr_intro_secuencia_1",
+        "path": "sprites/spr_intro_secuencia_1/spr_intro_secuencia_1.yy"
+      }
+    },
+    {
+      "id": {
+        "name": "spr_intro_secuencia_2",
+        "path": "sprites/spr_intro_secuencia_2/spr_intro_secuencia_2.yy"
+      }
+    },
+    {
+      "id": {
+        "name": "spr_intro_secuencia_3",
+        "path": "sprites/spr_intro_secuencia_3/spr_intro_secuencia_3.yy"
+      }
+    },
+    {
+      "id": {
+        "name": "snd_guardia_golpe_01",
+        "path": "sounds/snd_guardia_golpe_01/snd_guardia_golpe_01.yy"
+      }
+    },
+    {
+      "id": {
+        "name": "snd_guardia_golpe_02",
+        "path": "sounds/snd_guardia_golpe_02/snd_guardia_golpe_02.yy"
+      }
+    },
+    {
+      "id": {
+        "name": "snd_guardia_golpe_03",
+        "path": "sounds/snd_guardia_golpe_03/snd_guardia_golpe_03.yy"
+      }
+    },
+    {
+      "id": {
+        "name": "snd_guardia_choque_metal_01",
+        "path": "sounds/snd_guardia_choque_metal_01/snd_guardia_choque_metal_01.yy"
+      }
+    },
+    {
+      "id": {
+        "name": "snd_guardia_choque_metal_02",
+        "path": "sounds/snd_guardia_choque_metal_02/snd_guardia_choque_metal_02.yy"
+      }
+    },
+    {
+      "id": {
+        "name": "snd_guardia_choque_metal_03",
+        "path": "sounds/snd_guardia_choque_metal_03/snd_guardia_choque_metal_03.yy"
+      }
+    },
+    {
+      "id": {
+        "name": "snd_alebrije_zarpazo_01",
+        "path": "sounds/snd_alebrije_zarpazo_01/snd_alebrije_zarpazo_01.yy"
+      }
+    },
+    {
+      "id": {
+        "name": "snd_alebrije_zarpazo_02",
+        "path": "sounds/snd_alebrije_zarpazo_02/snd_alebrije_zarpazo_02.yy"
+      }
+    },
+    {
+      "id": {
+        "name": "snd_alebrije_zarpazo_03",
+        "path": "sounds/snd_alebrije_zarpazo_03/snd_alebrije_zarpazo_03.yy"
+      }
+    },
+    {
+      "id": {
+        "name": "snd_alebrije_ataque_magico_01",
+        "path": "sounds/snd_alebrije_ataque_magico_01/snd_alebrije_ataque_magico_01.yy"
+      }
+    },
+    {
+      "id": {
+        "name": "snd_alebrije_ataque_magico_02",
+        "path": "sounds/snd_alebrije_ataque_magico_02/snd_alebrije_ataque_magico_02.yy"
+      }
+    },
+    {
+      "id": {
+        "name": "snd_alebrije_ataque_magico_03",
+        "path": "sounds/snd_alebrije_ataque_magico_03/snd_alebrije_ataque_magico_03.yy"
+      }
+    },
+    {
+      "id": {
+        "name": "snd_esqueleto_ataque_01",
+        "path": "sounds/snd_esqueleto_ataque_01/snd_esqueleto_ataque_01.yy"
+      }
+    },
+    {
+      "id": {
+        "name": "snd_esqueleto_ataque_02",
+        "path": "sounds/snd_esqueleto_ataque_02/snd_esqueleto_ataque_02.yy"
+      }
+    },
+    {
+      "id": {
+        "name": "snd_esqueleto_ataque_03",
+        "path": "sounds/snd_esqueleto_ataque_03/snd_esqueleto_ataque_03.yy"
+      }
+    },
+    {
+      "id": {
+        "name": "snd_esqueleto_derrumbe_01",
+        "path": "sounds/snd_esqueleto_derrumbe_01/snd_esqueleto_derrumbe_01.yy"
+      }
+    },
+    {
+      "id": {
+        "name": "snd_esqueleto_derrumbe_02",
+        "path": "sounds/snd_esqueleto_derrumbe_02/snd_esqueleto_derrumbe_02.yy"
+      }
+    },
+    {
+      "id": {
+        "name": "snd_esqueleto_derrumbe_03",
+        "path": "sounds/snd_esqueleto_derrumbe_03/snd_esqueleto_derrumbe_03.yy"
+      }
+    },
+    {
+      "id": {
+        "name": "scr_enemy_sfx",
+        "path": "scripts/scr_enemy_sfx/scr_enemy_sfx.yy"
+      }
+    },
+    {
+      "id": {
+        "name": "scr_charro_epilogue",
+        "path": "scripts/scr_charro_epilogue/scr_charro_epilogue.yy"
+      }
+    },
+    {
+      "id": {
+        "name": "spr_charro_origen_1",
+        "path": "sprites/spr_charro_origen_1/spr_charro_origen_1.yy"
+      }
+    },
+    {
+      "id": {
+        "name": "spr_charro_origen_2",
+        "path": "sprites/spr_charro_origen_2/spr_charro_origen_2.yy"
+      }
+    },
+    {
+      "id": {
+        "name": "snd_charro_origen",
+        "path": "sounds/snd_charro_origen/snd_charro_origen.yy"
+      }
+    },
+    {
+      "id": {
+        "name": "scr_charro_boss",
+        "path": "scripts/scr_charro_boss/scr_charro_boss.yy"
+      }
+    },
+    {
+      "id": {
+        "name": "spr_charro_mejorado",
+        "path": "sprites/spr_charro_mejorado/spr_charro_mejorado.yy"
+      }
+    },
+    {
+      "id": {
+        "name": "sh_charro_alpha",
+        "path": "shaders/sh_charro_alpha/sh_charro_alpha.yy"
+      }
+    },
+    {
+      "id": {
+        "name": "obj_visor_animaciones",
+        "path": "objects/obj_visor_animaciones/obj_visor_animaciones.yy"
+      }
+    },
+    {
+      "id": {
+        "name": "rm_visor_animaciones",
+        "path": "rooms/rm_visor_animaciones/rm_visor_animaciones.yy"
+      }
+    },
+    {
+      "id": {
+        "name": "spr_xkan_correr_actual",
+        "path": "sprites/spr_xkan_correr_actual/spr_xkan_correr_actual.yy"
+      }
+    },
+    {
+      "id": {
+        "name": "spr_xkan_ataque_actual",
+        "path": "sprites/spr_xkan_ataque_actual/spr_xkan_ataque_actual.yy"
+      }
+    },
+    {
+      "id": {
+        "name": "spr_llorona_mejorada",
+        "path": "sprites/spr_llorona_mejorada/spr_llorona_mejorada.yy"
+      }
+    },
+    {
+      "id": {
+        "name": "scr_llorona_boss",
+        "path": "scripts/scr_llorona_boss/scr_llorona_boss.yy"
+      }
+    },
+    {
+      "id": {
+        "name": "sh_llorona_alpha",
+        "path": "shaders/sh_llorona_alpha/sh_llorona_alpha.yy"
+      }
+    },
+    {
+      "id": {
+        "name": "spr_nahual_mejorado",
+        "path": "sprites/spr_nahual_mejorado/spr_nahual_mejorado.yy"
+      }
+    },
+    {
+      "id": {
+        "name": "scr_nahual_boss",
+        "path": "scripts/scr_nahual_boss/scr_nahual_boss.yy"
+      }
+    },
+    {
+      "id": {
+        "name": "spr_alebrije_ancestral_nuevo",
+        "path": "sprites/spr_alebrije_ancestral_nuevo/spr_alebrije_ancestral_nuevo.yy"
+      }
+    },
+    {
+      "id": {
+        "name": "scr_alebrije_boss",
+        "path": "scripts/scr_alebrije_boss/scr_alebrije_boss.yy"
+      }
+    },
+    {
+      "id": {
+        "name": "snd_tema_llorona",
+        "path": "sounds/snd_tema_llorona/snd_tema_llorona.yy"
+      }
+    },
+    {
+      "id": {
+        "name": "snd_tema_nahual",
+        "path": "sounds/snd_tema_nahual/snd_tema_nahual.yy"
+      }
+    },
+    {
+      "id": {
+        "name": "obj_touch",
+        "path": "objects/obj_touch/obj_touch.yy"
+      }
+    },
+    {
+      "id": {
+        "name": "scr_mobile_controls",
+        "path": "scripts/scr_mobile_controls/scr_mobile_controls.yy"
+      }
+    }
+  ],
+  "resourceType": "GMProject",
+  "resourceVersion": "2.0",
+  "RoomOrderNodes": [
+    {
+      "roomId": {
+        "name": "rm_intro",
+        "path": "rooms/rm_intro/rm_intro.yy"
+      }
+    },
+    {
+      "roomId": {
+        "name": "rm_menu",
+        "path": "rooms/rm_menu/rm_menu.yy"
+      }
+    },
+    {
+      "roomId": {
+        "name": "Room1",
+        "path": "rooms/Room1/Room1.yy"
+      }
+    },
+    {
+      "roomId": {
+        "name": "rm_barranca",
+        "path": "rooms/rm_barranca/rm_barranca.yy"
+      }
+    },
+    {
+      "roomId": {
+        "name": "rm_templo",
+        "path": "rooms/rm_templo/rm_templo.yy"
+      }
+    },
+    {
+      "roomId": {
+        "name": "rm_alebrijes",
+        "path": "rooms/rm_alebrijes/rm_alebrijes.yy"
+      }
+    },
+    {
+      "roomId": {
+        "name": "rm_arena_llorona",
+        "path": "rooms/rm_arena_llorona/rm_arena_llorona.yy"
+      }
+    },
+    {
+      "roomId": {
+        "name": "rm_arena_charro",
+        "path": "rooms/rm_arena_charro/rm_arena_charro.yy"
+      }
+    },
+    {
+      "roomId": {
+        "name": "rm_arena_nahual",
+        "path": "rooms/rm_arena_nahual/rm_arena_nahual.yy"
+      }
+    },
+    {
+      "roomId": {
+        "name": "rm_arena_alebrije",
+        "path": "rooms/rm_arena_alebrije/rm_arena_alebrije.yy"
+      }
+    },
+    {
+      "roomId": {
+        "name": "rm_visor_animaciones",
+        "path": "rooms/rm_visor_animaciones/rm_visor_animaciones.yy"
+      }
+    }
+  ],
+  "templateType": "game",
+  "TextureGroups": [
+    {
+      "$GMTextureGroup": "",
+      "%Name": "Default",
+      "autocrop": true,
+      "border": 2,
+      "compressFormat": "bz2",
+      "customOptions": "",
+      "directory": "",
+      "groupParent": null,
+      "isScaled": true,
+      "loadType": "default",
+      "mipsToGenerate": 0,
+      "name": "Default",
+      "resourceType": "GMTextureGroup",
+      "resourceVersion": "2.0",
+      "targets": -1
+    },
+    {
+      "$GMTextureGroup": "",
+      "%Name": "SanLuceroFullResolution",
+      "autocrop": false,
+      "border": 2,
+      "compressFormat": "bz2",
+      "customOptions": "",
+      "directory": "",
+      "groupParent": null,
+      "isScaled": false,
+      "loadType": "default",
+      "mipsToGenerate": 0,
+      "name": "SanLuceroFullResolution",
+      "resourceType": "GMTextureGroup",
+      "resourceVersion": "2.0",
+      "targets": -1
+    }
+  ]
+}

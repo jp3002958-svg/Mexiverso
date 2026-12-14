@@ -1,0 +1,19 @@
+HISTORIA DEL CODICE - MEXIVERSO
+
+La introduccion aparece al abrir el juego, antes del menu principal.
+Incluye 20 escenas de la imagen proporcionada y la historia del Codice, Xkan e Ixtli.
+Enter, Espacio, flecha derecha o clic: avanzar.
+Flecha izquierda: escena anterior.
+A: activar/desactivar avance automatico.
+Esc: omitir e ir al menu.
+Al final, Enter abre el menu. En el menu, H permite volver a verla.
+La introduccion no modifica las partidas guardadas.
+
+Se conservan el menu, los tres niveles, el mapa, los jefes y los NPC originales.
+Los lugares y leyendas de la introduccion forman parte de la narracion; esta actualizacion no agrega los siete mundos descritos en el documento ni NPC famosos.
+Es una secuencia ilustrada con fundidos, sin voces ni banda sonora nueva.
+
+Recursos creados: rm_intro, obj_intro, spr_historia.
+Archivos modificados: mexiverso.yyp, obj_menu/Step_0.gml, obj_menu/Draw_64.gml, obj_world/Create_0.gml.
+Fuentes conservadas en arte_fuente/Historia_Mexiverso.png y Historia_original.txt.
+Verificacion: compilacion satisfactoria y revision visual en ejecucion de las imagenes y el texto.

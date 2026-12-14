@@ -1,0 +1,1 @@
+Menu actualizado con la imagen pixel art proporcionada. Cuatro botones: Jugar, Opciones, Creditos, Salir. Si hay partida guardada, Jugar permite continuar o iniciar una nueva (con confirmacion). El video fue retirado de recursos y archivos incluidos: historia -> menu directamente.
