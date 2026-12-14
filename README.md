@@ -18,10 +18,10 @@ Mexiverso es un proyecto en equipo. Cada integrante aportó una parte de la expe
 
 ## Jugar
 
-En **Releases** elige el archivo de tu plataforma. Para comprobar la integridad compara su huella SHA-256 con la de SHA256SUMS.txt.
+En [Releases](https://github.com/jp3002958-svg/Mexiverso/releases/tag/v0.1.0) elige el archivo de tu plataforma. Para comprobar la integridad compara su huella SHA-256 con la de SHA256SUMS.txt.
 
 - **Windows x64**. Extrae todo el ZIP y abre Mexiverso.exe. Conserva data.win junto al ejecutable.
-- **Android ARM64**. Instala el APK firmado y juega en horizontal. La interfaz táctil admite varios dedos.
+- **Android ARM64**. Instala el [APK firmado 1.0.1](https://github.com/jp3002958-svg/Mexiverso/releases/download/v0.1.0/Mexiverso-Android-arm64.apk) y juega en horizontal. La interfaz táctil admite varios dedos.
 
 | Acción | Teclado |
 |---|---|
@@ -56,7 +56,10 @@ python tools/validar_mapas.py
 
 ## Estado de la versión 0.1.0
 
+**Actualización de Android 1.0.1.** Esta compilación reduce los textos y el panel de mensajes. Agrupa el dibujo de las piedras por columnas cercanas a la cámara y limita las consultas para la sombra del jugador. La versión de Windows se conserva sin cambios.
+
 Versión de prueba con compensación de pasos de movimiento y botones táctiles redistribuidos. Windows compiló, pero el ejecutor local presentó un error de DLL. La firma Android se verificó. Queda pendiente la prueba en un teléfono físico.
 
 Mantén el repositorio privado hasta revisar los derechos de distribución de música, voces e ilustraciones. Los recursos de terceros conservan sus licencias originales.
+
 

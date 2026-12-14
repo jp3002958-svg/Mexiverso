@@ -1,5 +1,13 @@
 if(global.mx_ep_active){mx_epilogue_draw();exit;}
 var _p=instance_find(obj_player,0);if(!instance_exists(_p)) exit;
+if(mx_touch_visible()){
+ draw_set_alpha(0.72);draw_set_color(make_color_rgb(19,19,33));draw_roundrect(11,10,270,67,false);draw_set_alpha(1);
+ draw_sprite_ext(spr_ui_retrato,0,39,38,0.72,0.72,0,c_white,1);
+ for(var _heart=0;_heart<5;_heart++)draw_sprite_ext(_heart<_p.hp?spr_ui_corazon:spr_ui_corazon_vacio,0,81+_heart*23,28,0.35,0.35,0,c_white,1);
+ draw_sprite_ext(spr_ui_moneda,0,212,28,0.34,0.34,0,c_white,1);
+ draw_set_color(c_white);draw_text_transformed(226,21,string(global.coins),0.78,0.78,0);
+ draw_text_transformed(73,43,"Guardianes: "+string(global.defeated)+" / "+string(mx_room_editable(room)?global.mx_required_enemies:9),0.75,0.75,0);
+}else{
 draw_set_alpha(0.93);draw_set_color(make_color_rgb(24,23,32));draw_roundrect(12,12,410,104,false);draw_roundrect(653,12,948,92,false);draw_set_alpha(1);
 draw_set_color(make_color_rgb(172,118,57));draw_roundrect(12,12,410,104,true);draw_roundrect(653,12,948,92,true);
 draw_sprite_ext(spr_ui_retrato,0,56,57,1.12,1.12,0,c_white,1);
@@ -8,9 +16,22 @@ for(var _i=0;_i<5;++_i) draw_sprite_ext(_i<_p.hp ? spr_ui_corazon : spr_ui_coraz
 draw_sprite_ext(spr_ui_moneda,0,302,62,0.43,0.43,0,c_white,1);draw_set_color(c_white);draw_text(322,54,string(global.coins));
 draw_set_color(make_color_rgb(195,190,176));draw_text(105,84,"Guardianes: "+string(global.defeated)+" / "+string(mx_room_editable(room)?global.mx_required_enemies:9));
 if(global.mx_help && !mx_touch_visible()) {draw_set_color(make_color_rgb(247,215,164));draw_text(670,24,"Mover: A/D o flechas");draw_text(670,45,"Espacio: salto   J/X: golpe");draw_text(670,66,"E: hablar/arco   M: mapa");}
+}
 var _zone=["PUEBLO DE SAN LUCERO","CAMINO DEL CHARRO","BOSQUE DEL NAHUAL","REINO DE ALEBRIJES"][global.mx_stage];
 draw_set_halign(fa_center);draw_set_color(make_color_rgb(255,232,175));draw_text_transformed(530,29,mx_room_editable(room)?global.mx_zone_names[mx_lucero_zone(_p.x,_p.y+44)]:_zone,0.7,0.8,0);draw_set_halign(fa_left);
-if (global.dialog_timer>0) {
+if(global.dialog_timer>0 && mx_touch_visible()){
+ var _msg=global.dialog;
+ if(global.dialog_name=="Guitarron del recuerdo")_msg="Toca MARIACHI para invocarlo o PINATA para atacar.";
+ var _width=clamp(max(string_width(_msg),string_width(global.dialog_name))*0.75+30,280,500);
+ var _leftx=480-_width/2;
+ var _wrap=(_width-24)/0.75;
+ var _boxh=33+ceil(0.75*string_height_ext(_msg,19,_wrap));
+ var _yy=72;
+ if(_p.y-camera_get_view_y(cam)<_yy+_boxh+15)_yy=330-_boxh;
+ draw_set_alpha(0.83);draw_set_color(make_color_rgb(21,19,32));draw_roundrect(_leftx,_yy,_leftx+_width,_yy+_boxh,false);draw_set_alpha(1);
+ draw_set_color(make_color_rgb(255,206,117));draw_text_transformed(_leftx+12,_yy+6,global.dialog_name,0.78,0.78,0);
+ draw_set_color(c_white);draw_text_ext_transformed(_leftx+12,_yy+23,_msg,19,_wrap,0.75,0.75,0);
+}else if (global.dialog_timer>0) {
  var _dialog_shift=mx_touch_visible()?-210:0;
  draw_set_alpha(0.96);draw_set_color(make_color_rgb(24,23,32));draw_roundrect(70,417+_dialog_shift,890,524+_dialog_shift,false);draw_set_alpha(1);
  draw_set_color(make_color_rgb(236,180,78));draw_roundrect(70,417+_dialog_shift,890,524+_dialog_shift,true);draw_text(92,432+_dialog_shift,global.dialog_name);

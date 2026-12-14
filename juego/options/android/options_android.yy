@@ -1,7 +1,7 @@
 {
   "option_android_sync_amazon": false,
   "option_android_display_name": "Mexiverso",
-  "option_android_version": "1.0.0.0",
+  "option_android_version": "1.0.1.0",
   "option_android_tools_from_version": false,
   "option_android_build_tools": "37.0.0",
   "option_android_support_lib": "",
@@ -83,3 +83,4 @@
   "resourceType": "GMAndroidOptions",
   "resourceVersion": "2.0"
 }
+

@@ -1,10 +1,13 @@
 // Contact shadow follows the nearest real collision floor, not the player's airborne feet.
 if(mx_room_editable(room)) {
  var _foot=y+44;var _floor=1000000000;var _cx=x+14;
- for(var _i=0;_i<instance_number(obj_solid);_i++) {
-  var _tile=instance_find(obj_solid,_i);
-  if(_cx>=_tile.bbox_left && _cx<=_tile.bbox_right && _tile.bbox_top>=_foot-3 && _tile.bbox_top<_floor)_floor=_tile.bbox_top;
+ var _hits=ds_list_create();
+ var _num=collision_line_list(_cx,_foot-3,_cx,_foot+180,obj_solid,false,true,_hits,false);
+ for(var _i=0;_i<_num;_i++){
+  var _tile=_hits[| _i];
+  if(_tile.bbox_top>=_foot-3)_floor=min(_floor,_tile.bbox_top);
  }
+ ds_list_destroy(_hits);
  var _height=max(0,_floor-_foot);
  if(_height<180) {
   var _radius=18+_height*0.035;var _opacity=0.34*(1-_height/200);

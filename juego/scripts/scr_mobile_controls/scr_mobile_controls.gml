@@ -64,7 +64,7 @@ function mx_touch_draw(){
   for(var _i=0;_i<array_length(_bs);_i++){
    var _b=_bs[_i];var _active=global.mx_touch_down[_b[4]];
    draw_set_alpha(_active?0.78:(global.mx_paused?0.85:0.32));draw_set_color(_active?make_color_rgb(150,63,27):make_color_rgb(17,24,39));draw_roundrect(_b[0],_b[1],_b[2],_b[3],false);
-   draw_set_alpha(_active?1:0.8);draw_set_color(make_color_rgb(248,206,124));draw_roundrect(_b[0],_b[1],_b[2],_b[3],true);draw_set_alpha(1);draw_text((_b[0]+_b[2])/2,(_b[1]+_b[3])/2,_b[5]);
+   draw_set_alpha(_active?1:0.8);draw_set_color(make_color_rgb(248,206,124));draw_roundrect(_b[0],_b[1],_b[2],_b[3],true);draw_set_alpha(1);var _size=global.mx_paused?1:0.78;draw_text_transformed((_b[0]+_b[2])/2,(_b[1]+_b[3])/2,_b[5],_size,_size,0);
   }
  }
  draw_set_alpha(1);draw_set_halign(fa_left);draw_set_valign(fa_top);draw_set_color(c_white);

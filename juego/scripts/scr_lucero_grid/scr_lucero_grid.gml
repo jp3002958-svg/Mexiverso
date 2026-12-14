@@ -9,6 +9,19 @@ function mx_build_lucero_grid() {
 function mx_read_editor_room() {
  global.mx_grid_spans=[];global.mx_ladders=[];global.mx_checks=[];
  with(obj_solid)array_push(global.mx_grid_spans,[x,y,sprite_width,sprite_height,variable_instance_exists(id,"mx_material")?mx_material:0]);
+ if(mx_mobile()){
+  // Static geometry stays solid. Only one instance submits the visible stone columns.
+  global.mx_columns=array_create(1+ceil(room_width/128));
+  for(var _j=0;_j<array_length(global.mx_columns);_j++)global.mx_columns[_j]=[];
+  var _renderer=instance_find(obj_ed_bloque_piedra,0);
+  with(obj_ed_bloque_piedra){
+   var _bin=clamp(floor(x/128),0,array_length(global.mx_columns)-1);
+   var _mat=(mx_material==2 && y>=800)?5:mx_material;
+   var _edge=!collision_point(x+sprite_width*0.5,y-1,obj_solid,false,true);
+   array_push(global.mx_columns[_bin],[x,y,sprite_width,sprite_height,_mat,_edge]);
+   visible=(id==_renderer);
+  }
+ }
  with(obj_ed_escalera)array_push(global.mx_ladders,[x+sprite_width/2,y,y+ladder_height]);
  with(obj_ed_guardado)array_push(global.mx_checks,[x+sprite_width/2,y+sprite_height]);
  global.mx_required_enemies=instance_number(obj_enemy);
