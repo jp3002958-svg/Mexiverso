@@ -2,11 +2,13 @@ if(mx_room_editable(room)) {
  gpu_set_texfilter(false);var _cx=camera_get_view_x(cam);var _cy=camera_get_view_y(cam);
  draw_clear(make_color_rgb(13,21,38));
  // One continuous city panorama: preserve aspect ratio and avoid tile seams.
+ if(_cy<704){
  var _bgscale=640/sprite_get_height(spr_ciudad_charro);
  var _bgwidth=sprite_get_width(spr_ciudad_charro)*_bgscale;
  var _progress=clamp(_cx/max(1,room_width-960),0,1);
  draw_sprite_ext(spr_ciudad_charro,0,round(_cx-_progress*max(0,_bgwidth-960)),_cy-80,_bgscale,_bgscale,0,[c_white,make_color_rgb(145,180,220),make_color_rgb(125,205,155),make_color_rgb(195,135,235)][global.mx_stage],1);
  draw_set_color(make_color_rgb(19,28,49));draw_set_alpha(0.14);draw_rectangle(_cx,_cy,_cx+960,_cy+540,false);draw_set_alpha(1);
+ }
  // Below the plaza floor, rock completely occludes the surface panorama.
  var _rock_top=704;
  if(_cy+540>_rock_top) {

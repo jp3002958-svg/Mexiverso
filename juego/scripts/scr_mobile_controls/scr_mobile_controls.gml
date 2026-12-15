@@ -37,6 +37,11 @@ function mx_pause_set(_pause){
 }
 function mx_touch_update(){
  if(keyboard_check_pressed(vk_f10) && !mx_mobile())global.mx_touch_preview=!global.mx_touch_preview;
+ if(os_type==os_windows && !global.mx_touch_preview && !global.mx_paused){
+  if(keyboard_check_pressed(vk_f10)){global.mx_touch_down=array_create(256,false);global.mx_touch_pressed=array_create(256,false);}
+  if(instance_exists(obj_world) && !global.mx_ep_active && (keyboard_check_pressed(vk_backspace) || keyboard_check_pressed(vk_escape))){mx_pause_set(true);wait_release=true;}
+  return;
+ }
  var _old=global.mx_touch_down;var _now=array_create(256,false);
  var _buttons=mx_touch_buttons();
  var _points=[];

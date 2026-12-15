@@ -1,4 +1,4 @@
-if(mx_mobile() && mx_room_editable(room)){
+if((mx_mobile() || os_type==os_windows) && mx_room_editable(room)){
  var _left=camera_get_view_x(view_camera[0]),_up=camera_get_view_y(view_camera[0]);
  var _first=max(0,floor(_left/128)-1),_last=min(array_length(global.mx_columns)-1,floor((_left+960)/128));
  // Draw textures together, then all bevels, avoiding a texture change per stone.

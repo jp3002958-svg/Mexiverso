@@ -9,7 +9,7 @@ function mx_build_lucero_grid() {
 function mx_read_editor_room() {
  global.mx_grid_spans=[];global.mx_ladders=[];global.mx_checks=[];
  with(obj_solid)array_push(global.mx_grid_spans,[x,y,sprite_width,sprite_height,variable_instance_exists(id,"mx_material")?mx_material:0]);
- if(mx_mobile()){
+ if(mx_mobile() || os_type==os_windows){
   // Static geometry stays solid. Only one instance submits the visible stone columns.
   global.mx_columns=array_create(1+ceil(room_width/128));
   for(var _j=0;_j<array_length(global.mx_columns);_j++)global.mx_columns[_j]=[];
